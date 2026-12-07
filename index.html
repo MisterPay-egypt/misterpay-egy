@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2442673623179201');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2442673623179201&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MisterPay - ميستر باي | خليك ديماً الأول</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Tajawal',sans-serif}
+html,body{width:100%;max-width:100%;overflow-x:clip;scroll-behavior:smooth}
+body{background:#f3f1fb;color:#0f172a;line-height:1.6;position:relative}
+.container{width:100%;max-width:1120px;margin:0 auto;padding:0 14px}
+a{text-decoration:none}
+button{font-family:'Tajawal',sans-serif}
+svg.modern-icon{display:block;flex-shrink:0;vector-effect:non-scaling-stroke}
+.bg-decor{position:fixed;top:0;left:0;width:100%;height:100vh;z-index:0;pointer-events:none;overflow:hidden;background:linear-gradient(180deg,#f3f1fb 0%,#ece9f7 50%,#f8f6ff 100%);transform:translateZ(0);will-change:auto}
+.bg-decor .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.18;transform:translateZ(0)}
+.bg-decor .blob-purple{width:440px;height:440px;background:radial-gradient(circle at 30% 30%,#8b5cf6,#5b21b6 70%);top:-150px;left:-150px}
+.bg-decor .blob-yellow{width:380px;height:380px;background:radial-gradient(circle at 30% 30%,#facc15,#d97706 70%);bottom:-130px;right:-130px}
+.bg-decor svg.bg-lines{position:absolute;left:0;top:0;width:100%;height:100vh;display:block}
+.bg-decor .line{fill:none;stroke-linecap:round;opacity:.75}
+header,section,footer{position:relative;z-index:2}
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding:11px 0;background:rgba(243,241,251,.92);backdrop-filter:blur(14px);box-shadow:0 8px 24px rgba(40,20,90,.12);border-bottom:1px solid #ddd6fe;transition:.25s ease}
+header.scrolled{background:#f3f1fb;padding:9px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:19px;color:#071b3a;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.logo span.brand-accent{color:#f59e0b}
+.logo-icon{width:38px;height:38px;border-radius:12px;background:transparent;display:grid;place-items:center;flex-shrink:0;overflow:visible}
+.logo-icon svg{width:32px;height:32px;overflow:visible}
+.nav-links{display:flex;gap:22px}
+.nav-links a{color:#334155;font-weight:700;font-size:14.5px;transition:.2s ease}
+.nav-links a:hover{color:#8b5cf6}
+.btn-wa{background:#071b3a;color:#fff;padding:9px 18px;border-radius:999px;font-weight:800;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;transition:.2s ease;border:1px solid #071b3a}
+.btn-wa:hover{background:#8b5cf6;border-color:#8b5cf6}
+.menu-btn{display:none;width:38px;height:38px;border:1px solid #e2e8f0;border-radius:11px;background:#fff;color:#071b3a;place-items:center;cursor:pointer;flex-shrink:0}
+@media(max-width:850px){.nav-links,.btn-wa.hide-m{display:none}.menu-btn{display:grid}}
+.overlay{display:none;position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:60}
+.overlay.show{display:block}
+.sidebar{position:fixed;top:0;right:-300px;width:280px;height:100%;background:#fff;z-index:61;transition:.28s ease;padding:20px;overflow-y:auto}
+.sidebar.open{right:0}
+.sidebar-close{width:34px;height:34px;border-radius:999px;border:1px solid #e2e8f0;background:#f8fafc;color:#0f172a;font-weight:800;cursor:pointer}
+.sidebar a{display:flex;align-items:center;justify-content:space-between;padding:13px 8px;color:#334155;font-weight:700;border-bottom:1px solid #f1f5f9;font-size:14.5px}
+.sidebar a:hover{color:#8b5cf6}
+.intro-suite{padding:76px 0 0}
+.intro-shell{display:flex;flex-direction:column;gap:12px;width:100%}
+.search-wrapper{position:relative;z-index:30;width:100%}
+.search-lens-card{background:#fff;border:1.5px solid #e9d5ff;border-radius:15px;padding:7px 9px 7px 12px;display:flex;align-items:center;gap:8px;box-shadow:0 8px 20px rgba(139,92,246,.08)}
+.search-lens-card.open{border-color:#8b5cf6;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.search-lens-card input{border:0;background:transparent;outline:none;width:100%;min-width:0;font-size:13.5px;font-weight:700;color:#0f172a}
+.search-go-btn{background:#071b3a;color:#fff;border:0;border-radius:10px;padding:7px 16px;font-size:13px;font-weight:800;cursor:pointer;flex-shrink:0}
+.search-suggestions-box{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border:1px solid #8b5cf6;border-top:1px solid #e2e8f0;border-bottom-left-radius:15px;border-bottom-right-radius:15px;box-shadow:0 16px 32px rgba(15,23,42,.14);overflow:hidden;z-index:35}
+.search-suggestions-box.show{display:block}
+.suggestion-item{width:100%;border:0;background:transparent;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:right;cursor:pointer;border-bottom:1px solid #f1f5f9}
+.suggestion-item:last-child{border-bottom:0}
+.suggestion-item:hover,.suggestion-item.active{background:#f5f3ff}
+.suggestion-main{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;color:#0f172a}
+.suggestion-main mark{background:#ede9fe;color:#7c3aed;padding:0 3px;border-radius:4px;font-weight:900}
+.suggestion-tag{font-size:11px;font-weight:800;color:#7c3aed;background:#f5f3ff;border:1px solid #ddd6fe;padding:2px 8px;border-radius:999px;flex-shrink:0}
+.suggestion-empty{padding:12px 14px;font-size:13px;font-weight:700;color:#64748b;text-align:center}
+.slider-image-box{width:100%;height:380px;border-radius:16px;border:1.5px solid #e9d5ff;background:#f5f3ff;overflow:hidden;box-shadow:0 10px 24px rgba(139,92,246,.10);position:relative;cursor:pointer}
+@media(max-width:600px){.slider-image-box{height:210px}}
+.slider-image-box img{width:100%;height:100%;object-fit:cover;display:block}
+.slider-arrow{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:999px;border:0;background:rgba(255,255,255,.92);color:#071b3a;font-size:18px;font-weight:900;display:grid;place-items:center;cursor:pointer;z-index:5;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.slider-arrow.right{right:10px}
+.slider-arrow.left{left:10px}
+.slider-details-btn{position:absolute;bottom:12px;right:12px;z-index:5;background:#071b3a;color:#fff;border:0;padding:8px 15px;border-radius:999px;font-size:12px;font-weight:900;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.suite-dots{display:flex;justify-content:center;gap:6px;margin-top:2px}
+.suite-dot{width:8px;height:8px;border-radius:999px;border:0;background:#cbd5e1;cursor:pointer}
+.suite-dot.active{width:20px;background:#8b5cf6}
+.section{padding:28px 0;position:relative;z-index:2}
+.section h2{text-align:center;font-size:24px;font-weight:900;color:#071b3a}
+.section h2 span{color:#8b5cf6}
+.section p.sub{text-align:center;color:#64748b;margin-top:4px;font-size:13px;font-weight:700}
+.tall-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px;width:100%}
+@media(max-width:600px){.tall-wrap{gap:10px}}
+.tall-card{background:#fff;border:1px solid #e9e9e9;border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(12,39,81,.05);cursor:pointer;display:flex;flex-direction:column;width:100%}
+.tall-img{position:relative;width:100%;height:190px;overflow:hidden;background:#f5f3ff;flex-shrink:0}
+@media(max-width:600px){.tall-img{height:130px}}
+.tall-img img{width:100%;height:100%;object-fit:cover;display:block}
+.tall-badge{position:absolute;top:8px;right:50%;transform:translateX(50%);background:#071b3a;color:#fff;border:1px solid rgba(255,255,255,.2);font-size:10px;font-weight:800;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.tall-body{padding:11px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:6px;flex:1}
+.tall-body h3{font-size:14.5px;font-weight:900;color:#071b3a;line-height:1.3}
+.tall-body p{font-size:11.5px;font-weight:700;color:#64748b;line-height:1.45}
+.tall-btn{margin-top:4px;background:#071b3a;color:#fff;border:0;border-radius:10px;padding:8px 10px;font-size:12px;font-weight:900;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;width:100%}
+.top-products{padding:24px 0 6px;width:100%}
+.top-head{text-align:center;margin-bottom:14px}
+.top-head h2{font-size:22px;font-weight:900;color:#071b3a}
+.top-head h2 span{color:#8b5cf6}
+.top-head p{font-size:13px;color:#64748b;font-weight:700;margin-top:2px}
+.products-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:100%}
+@media(max-width:850px){.products-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.prod-card{width:100%;background:#fff;border:1px solid #e9e9e9;border-radius:16px;overflow:hidden;box-shadow:0 6px 16px rgba(12,39,81,.05);cursor:pointer;position:relative;display:flex;flex-direction:column}
+.vc-ribbon{position:absolute;top:10px;left:-34px;background:#8b5cf6;color:#fff;font-size:9px;font-weight:800;padding:3px 34px;transform:rotate(-45deg);z-index:10;white-space:nowrap;pointer-events:none}
+.prod-img{width:100%;height:125px;position:relative;overflow:hidden;background:#f1f5f9;flex-shrink:0}
+@media(max-width:600px){.prod-img{height:110px}}
+.prod-img img{width:100%;height:100%;object-fit:cover;display:block}
+.prod-badge{position:absolute;top:8px;right:8px;background:#8b5cf6;color:#fff;font-size:9.5px;font-weight:800;padding:3px 9px;border-radius:999px;z-index:2}
+.prod-badge.vip{background:#071b3a;border:1px solid #facc15}
+.prod-body{padding:10px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.prod-body h3{font-size:13.5px;font-weight:900;line-height:1.35;min-height:36px;display:flex;align-items:center;justify-content:center;color:#10264b}
+.prod-body .price{font-size:13.5px;font-weight:900;color:#7c3aed;margin:5px 0 8px}
+.order-btn{width:100%;background:#071b3a;color:#fff;border:0;border-radius:999px;padding:8px 10px;font-size:12px;font-weight:900;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px}
+.why{padding:24px 0 6px;text-align:center;width:100%}
+.why h2{font-size:22px;font-weight:900;color:#071b3a}
+.why h2 span{color:#8b5cf6}
+.why p{font-size:13px;color:#64748b;font-weight:700;margin-top:3px}
+.why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px;width:100%}
+@media(max-width:850px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.why-card{background:#fff;border:1px solid #e9e9e9;border-radius:16px;padding:15px 10px;box-shadow:0 6px 16px rgba(12,39,81,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%}
+.why-icon{width:40px;height:40px;border-radius:12px;background:#f5f3ff;color:#7c3aed;display:grid;place-items:center;margin-bottom:8px;flex-shrink:0}
+.why-icon svg{width:20px;height:20px}
+.why-card h3{font-size:13.5px;font-weight:900;margin-bottom:3px;color:#10264b}
+.why-card p{font-size:11.5px;color:#64748b;font-weight:700;line-height:1.45}
+.bottom-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 22px;width:100%}
+@media(max-width:700px){.bottom-grid{grid-template-columns:1fr}}
+.review-box{background:#071b3a;border-radius:16px;padding:18px 16px;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(11,45,97,.18);min-height:140px;width:100%}
+.review-text{flex:1;text-align:center}
+.review-text h3{font-size:17px;font-weight:900;margin-bottom:5px}
+.review-stars{color:#facc15;font-size:14px;letter-spacing:2px;margin-bottom:5px}
+.review-text p{font-size:13.5px;font-weight:800;line-height:1.6;color:#fff;min-height:44px}
+.review-text b{display:block;margin-top:6px;font-size:12px;color:#ddd6fe}
+.pay-box{background:#fff;border:1px solid #e9e9e9;border-radius:16px;padding:16px;box-shadow:0 6px 16px rgba(12,39,81,.04);text-align:center;display:flex;flex-direction:column;justify-content:center;width:100%}
+.pay-box h3{font-size:17px;font-weight:900;margin-bottom:12px;color:#071b3a}
+.pay-methods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%}
+.pay-item{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:800;color:#334155}
+.pay-logo{width:100%;max-width:66px;height:42px;border-radius:10px;overflow:hidden;border:1px solid #e9e9e9;background:#fff;display:grid;place-items:center}
+.pay-logo img{width:100%;height:100%;object-fit:contain;display:block;padding:4px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;width:100%}
+@media(max-width:850px){.grid3{grid-template-columns:1fr}}
+.step-item{background:#fff;border:1px solid #e9e9e9;border-radius:16px;padding:16px 14px;text-align:center;box-shadow:0 6px 16px rgba(12,39,81,.04);width:100%}
+.step-num{width:48px;height:48px;background:#071b3a;color:#fff;display:grid;place-items:center;margin:0 auto 10px;border-radius:14px;position:relative}
+.step-num svg{width:22px;height:22px}
+.step-num i{position:absolute;top:-6px;right:-6px;width:22px;height:22px;background:#8b5cf6;color:#fff;border:2px solid #fff;border-radius:999px;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:11px}
+.card{background:#fff;padding:18px;border-radius:16px;box-shadow:0 6px 16px rgba(12,39,81,.04);border:1px solid #e9e9e9;width:100%;display:flex;flex-direction:column;align-items:flex-start}
+.card h3{margin:10px 0 4px;font-size:16px;font-weight:800;color:#10264b}
+.card p{color:#64748b;line-height:1.6;font-size:13px}
+.icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;flex-shrink:0}
+.icon svg{width:20px;height:20px}
+footer{background:#071b3a;color:#fff;text-align:center;padding:42px 16px;margin-top:12px;width:100%}
+.btn-blue{background:#fff;color:#071b3a;border-radius:999px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.wa-float{position:fixed;bottom:16px;left:16px;width:44px;height:44px;background:#25D366;border:0;border-radius:999px;display:flex;align-items:center;justify-content:center;z-index:9999;box-shadow:0 8px 20px rgba(37,211,102,.45)}
+.wa-float svg{width:24px;height:24px;fill:#fff}
+.wa-dot{position:absolute;top:1px;right:1px;width:15px;height:15px;background:#e11d48;color:#fff;font-size:10px;font-weight:900;border-radius:999px;display:grid;place-items:center;border:2px solid #fff}
+</style>
+</head>
+<body>
+
+<div class="bg-decor" aria-hidden="true">
+  <div class="blob blob-purple"></div>
+  <div class="blob blob-yellow"></div>
+  <svg class="bg-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+    <path class="line" d="M -20 120 C 250 60, 550 180, 1020 80" stroke="#6d28d9" stroke-width="14"/>
+    <path class="line" d="M -20 155 C 250 95, 550 215, 1020 115" stroke="#eab308" stroke-width="11" opacity=".85"/>
+    <path class="line" d="M -20 880 C 250 940, 550 820, 1020 920" stroke="#d97706" stroke-width="14"/>
+    <path class="line" d="M -20 915 C 250 975, 550 855, 1020 955" stroke="#6d28d9" stroke-width="11" opacity=".70"/>
+  </svg>
+</div>
+
+<header id="header">
+  <div class="container nav">
+    <a href="#" class="logo">
+      <span class="logo-icon"><svg viewBox="0 0 36 36"><defs><linearGradient id="spiralGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="55%" stop-color="#a855f7"/><stop offset="100%" stop-color="#facc15"/></linearGradient></defs><path d="M7 11 C 11 4, 22 4, 27 9 C 31 14, 29 22, 22 22 C 16 22, 13 17, 17 13 C 20 10, 24 12, 23 16" fill="none" stroke="url(#spiralGrad)" stroke-width="3.2" stroke-linecap="round"/><circle cx="23" cy="16" r="2.4" fill="#facc15"/></svg></span>
+      <span>Mister <span class="brand-accent">Pay</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#subscriptions">الاشتراكات</a>
+      <a href="#all-products">المنتجات</a>
+      <a href="#how">إزاي تشتغل</a>
+      <a href="#features">المميزات</a>
+    </nav>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn-wa hide-m" href="https://wa.me/201064702260?text=عايز أطلب من MisterPay" target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+      <button type="button" class="menu-btn" onclick="openMenu()" aria-label="فتح القائمة"><svg class="modern-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+<aside class="sidebar" id="sidebar" aria-label="القائمة الجانبية">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+    <b>القائمة</b>
+    <button type="button" class="sidebar-close" onclick="closeMenu()" aria-label="إغلاق القائمة">✕</button>
+  </div>
+  <a href="#subscriptions" onclick="closeMenu()">الاشتراكات</a>
+  <a href="#all-products" onclick="closeMenu()">المنتجات</a>
+  <a href="#how" onclick="closeMenu()">إزاي تشتغل</a>
+  <a href="#features" onclick="closeMenu()">المميزات</a>
+  <a href="fol2.html?category=ادوات AI" onclick="closeMenu()">ادوات AI</a>
+  <a href="fol2.html?category=قنوات" onclick="closeMenu()">القنوات</a>
+  <a href="fol2.html?category=العاب" onclick="closeMenu()">الألعاب</a>
+  <a href="https://wa.me/201064702260" target="_blank" rel="noopener noreferrer" style="background:#071b3a;color:#fff;justify-content:center;border-radius:12px;margin-top:16px;border:0">اطلب الآن على واتساب</a>
+</aside>
+
+<section class="intro-suite">
+  <div class="container">
+    <div class="intro-shell">
+      <div class="search-wrapper" id="searchWrapper">
+        <div class="search-lens-card" id="searchLensCard">
+          <svg class="modern-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="introSearchInput" autocomplete="off" placeholder="ابحث عن Ai ..." oninput="handleSearchInput()" onfocus="handleSearchInput()" onkeydown="handleSearchKeydown(event)">
+          <button type="button" class="search-go-btn" onclick="runIntroSearch()">بحث</button>
+        </div>
+        <div class="search-suggestions-box" id="searchSuggestionsBox" role="listbox" aria-label="اقتراحات البحث"></div>
+      </div>
+
+      <div class="slider-image-box" title="اضغط للتقليب">
+        <img id="mainSliderImg" src="most.jpg" alt="سلايدر الخدمات">
+        <button type="button" class="slider-arrow right" onclick="event.stopPropagation(); goSlide(cur - 1)" aria-label="السابق">‹</button>
+        <button type="button" class="slider-arrow left" onclick="event.stopPropagation(); goSlide(cur + 1)" aria-label="التالي">›</button>
+        <button type="button" class="slider-details-btn" onclick="event.stopPropagation(); goToCurrentCategory()">‹ تفاصيل أكثر</button>
+      </div>
+      <div class="suite-dots">
+        <button type="button" class="suite-dot active" onclick="goSlide(0)" aria-label="أدوات AI"></button>
+        <button type="button" class="suite-dot" onclick="goSlide(1)" aria-label="القنوات"></button>
+        <button type="button" class="suite-dot" onclick="goSlide(2)" aria-label="الألعاب"></button>
+        <button type="button" class="suite-dot" onclick="goSlide(3)" aria-label="عرض جديد"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="all-products" style="padding-top:14px;padding-bottom:6px">
+  <div class="container">
+    <h2>ادفع كاش وستلم خدمتك مع  <span>MisterPay</span></h2>
+    <p class="sub">احصل الان على بطاقة Misterpay وطلب الخدمات مجانا ...</p>
+
+    <div id="subscriptions" style="padding-top:12px">
+      <div class="tall-wrap">
+        <div class="tall-card" onclick="window.location.href='fol2.html?category=قنوات'">
+          <div class="tall-img">
+            <span class="tall-badge">⚡ تفعيل فوري</span>
+            <img src="Go.jpg" alt="القنوات" loading="lazy">
+          </div>
+          <div class="tall-body">
+            <h3>اشتراكات القنوات</h3>
+            <p>Netflix - شاهد - beIN Sport<br>وكل القنوات في مكان واحد</p>
+            <button type="button" class="tall-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=قنوات'">تجديد باقات TV </button>
+          </div>
+        </div>
+
+        <div class="tall-card" onclick="window.location.href='fol2.html?category=ادوات AI'">
+          <div class="tall-img">
+            <span class="tall-badge">⚡ تفعيل فوري</span>
+            <img src="aitool3.jpg" alt="الذكاء الاصطناعي" loading="lazy">
+          </div>
+          <div class="tall-body">
+            <h3>اشتراكات الذكاء الاصطناعي</h3>
+            <p>ChatGPT - Gemini - Claude - Grok<br>القوة لأقوى نماذج AI</p>
+            <button type="button" class="tall-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=ادوات AI'">باقات أدوات AI</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="top-products">
+      <div class="top-head">
+        <h2>المنتجات <span>الأكثر طلباً</span></h2>
+        <p>اختيارات العملاء بأفضل الأسعار</p>
+      </div>
+
+      <div class="products-grid">
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=قنوات'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge">الأكثر طلباً</span><img src="nel.jpg" alt="Netflix"></div>
+          <div class="prod-body">
+            <h3>Netflix باقات</h3>
+            <div class="price">499 جنية</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=قنوات'">اطلب الآن</button>
+          </div>
+        </div>
+
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=العاب'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge">الأكثر طلباً</span><img src="Gg.jpg" alt="PUBG"></div>
+          <div class="prod-body">
+            <h3>شحن شدات PUBG-M</h3>
+            <div class="price">50 جنية</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=العاب'">اطلب الآن</button>
+          </div>
+        </div>
+
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=ادوات AI'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge vip">VIP</span><img src="cla.jpg" alt="Claude Pro"></div>
+          <div class="prod-body">
+            <h3>Claude Pro</h3>
+            <div class="price">899 EGP</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=ادوات AI'">اطلب الآن</button>
+          </div>
+        </div>
+
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=قنوات'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge">الأكثر طلباً</span><img src="bein.jpg" alt="beIN Sport"></div>
+          <div class="prod-body">
+            <h3>اشتراك beIN Sport</h3>
+            <div class="price">1199 جنيه</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=قنوات'">اطلب الآن</button>
+          </div>
+        </div>
+
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=ادوات AI'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge">الأكثر طلباً</span><img src="Gat.jpg" alt="ChatGPT Plus"></div>
+          <div class="prod-body">
+            <h3>ChatGPT Plus</h3>
+            <div class="price">749 جنيه</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=ادوات AI'">اطلب الآن</button>
+          </div>
+        </div>
+
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=ادوات AI'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge">الأكثر طلباً</span><img src="Gemy.jpg" alt="Gemini Pro"></div>
+          <div class="prod-body">
+            <h3>Gemini Pro</h3>
+            <div class="price">699 جنيه</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=ادوات AI'">اطلب الآن</button>
+          </div>
+        </div>
+
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=العاب'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge">الأكثر طلباً</span><img src="freefire.jpg" alt="Free Fire"></div>
+          <div class="prod-body">
+            <h3>Free Fire شحن الان</h3>
+            <div class="price">299 جنيه</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=العاب'">اطلب الآن</button>
+          </div>
+        </div>
+
+        <div class="prod-card" onclick="window.location.href='fol2.html?category=العاب'">
+          <div class="vc-ribbon">Vodafone Cash</div>
+          <div class="prod-img"><span class="prod-badge">الأكثر طلباً</span><img src="crossfire.jpg" alt="CrossFire"></div>
+          <div class="prod-body">
+            <h3>CrossFire شحن الان</h3>
+            <div class="price">من 35 جنيه</div>
+            <button type="button" class="order-btn" onclick="event.stopPropagation();window.location.href='fol2.html?category=العاب'">اطلب الآن</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="why">
+      <h2>ليه تختار <span>MisterPay</span> ؟</h2>
+      <p>مميزات تخليك متصل من غير قلق</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3>أسعار مناسبة</h3>
+          <p>أفضل سعر مقابل خدمة مضمونة</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          <h3>سرعة في التفعيل</h3>
+          <p>تفعيل فوري في دقايق</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>أمان وخصوصية</h3>
+          <p>حسابات مضمونة وآمنة 100%</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
+          <h3>دعم فني سريع</h3>
+          <p>معاك على مدار الساعة</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-grid">
+      <div class="review-box">
+        <div class="review-text">
+          <h3>آراء عملائنا</h3>
+          <div class="review-stars">★★★★★</div>
+          <p id="reviewText">"أفضل موقع اشتراكات اشتريت منه، فعلولي Netflix في 5 دقايق"</p>
+          <b id="reviewName">أحمد محمد - مصر 🇪🇬</b>
+        </div>
+      </div>
+      <div class="pay-box">
+        <h3>طرق الدفع المتاحة</h3>
+        <div class="pay-methods">
+          <div class="pay-item"><div class="pay-logo"><img src="vodass.jpg" alt="فودافون كاش"></div><span>فودافون كاش</span></div>
+          <div class="pay-item"><div class="pay-logo"><img src="farrr.jpg" alt="فوري"></div><span>فوري</span></div>
+          <div class="pay-item"><div class="pay-logo"><img src="Ple.jpg" alt="فيزا"></div><span>فيزا</span></div>
+          <div class="pay-item"><div class="pay-logo"><img src="Insta.jpg" alt="ماستر كارد"></div><span>WE PAY</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="container">
+    <h2>إزاي <span>تشتغل</span>؟</h2>
+    <p class="sub">٣ خطوات بس وخدمتك جاهزة</p>
+    <div class="grid3">
+      <div class="step-item">
+        <div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><i>1</i></div>
+        <h3 style="margin:6px 0 4px;color:#071b3a;font-size:16px;font-weight:900">اختار خدمتك</h3>
+        <p style="color:#64748b;font-size:12.5px;font-weight:700">تصفح أدوات AI أو القنوات أو شحن الألعاب</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg><i>2</i></div>
+        <h3 style="margin:6px 0 4px;color:#071b3a;font-size:16px;font-weight:900">أتمم الطلب</h3>
+        <p style="color:#64748b;font-size:12.5px;font-weight:700">ادفع بالوسيلة المناسبة ليك وأكد طلبك</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><i>3</i></div>
+        <h3 style="margin:6px 0 4px;color:#071b3a;font-size:16px;font-weight:900">استلم فوراً</h3>
+        <p style="color:#64748b;font-size:12.5px;font-weight:700">استلم اشتراكك أو شحنك وابدأ فوراً</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features" style="padding-top:6px">
+  <div class="container">
+    <h2>ليه تختار <span>MisterPay</span>؟</h2>
+    <p class="sub">سرعة تنفيذ وموثوقية تخليك شغال من غير تعطيل</p>
+    <div class="grid3">
+      <div class="card">
+        <div class="icon" style="background:#8b5cf6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3>تسليم وتفعيل سريع</h3>
+        <p>بننجز طلبك بسرعة ووضوح عشان تشتغل وتكمل شغلك من غير انتظار طويل</p>
+      </div>
+      <div class="card">
+        <div class="icon" style="background:#071b3a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>حسابات واشتراكات مضمونة</h3>
+        <p>باقات وأدوات مختارة بعناية مع متابعة ودعم واضح بعد التفعيل</p>
+      </div>
+      <div class="card">
+        <div class="icon" style="background:#f59e0b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></div>
+        <h3>سهل على الموبايل والكمبيوتر</h3>
+        <p>تقدر تطلب وتتابع وتستخدم خدماتك من أي جهاز بسهولة تامة</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div style="width:52px;height:52px;background:rgba(255,255,255,.12);border-radius:14px;display:grid;place-items:center;margin:0 auto;border:1px solid rgba(255,255,255,.16)"><svg width="28" height="28" viewBox="0 0 36 36"><defs><linearGradient id="spiralGrad2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a78bfa"/><stop offset="55%" stop-color="#a855f7"/><stop offset="100%" stop-color="#facc15"/></linearGradient></defs><path d="M7 11 C 11 4, 22 4, 27 9 C 31 14, 29 22, 22 22 C 16 22, 13 17, 17 13 C 20 10, 24 12, 23 16" fill="none" stroke="url(#spiralGrad2)" stroke-width="3.2" stroke-linecap="round"/><circle cx="23" cy="16" r="2.4" fill="#facc15"/></svg></div>
+  <h2 style="font-size:25px;margin:12px 0 6px;font-weight:900;color:#fff">جاهز تبدأ؟ اطلب دلوقتي</h2>
+  <p style="color:#ddd6fe;margin-bottom:18px;font-size:13.5px">متخليش عميل يستناك. تواصل معانا على واتساب وهننجز طلبك فوراً</p>
+  <a class="btn-blue" style="padding:12px 26px;font-size:14.5px" href="https://wa.me/201064702260?text=عايز أطلب من MisterPay" target="_blank" rel="noopener noreferrer">اطلب الآن على واتساب</a>
+  <div style="margin-top:30px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15)"><p style="color:#ddd6fe;font-size:12px">MisterPay © 2026 - متخليش عميل يستناك</p></div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201064702260?text=أهلاً، عايز استفسر عن MisterPay" target="_blank" rel="noopener noreferrer" aria-label="تواصل على واتساب">
+  <span class="wa-dot">1</span>
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 019.88 9.89c0 5.45-4.44 9.88-9.89 9.88z"/></svg>
+</a>
+
+<script>
+  function openMenu(){document.getElementById('sidebar').classList.add('open');document.getElementById('overlay').classList.add('show')}
+  function closeMenu(){document.getElementById('sidebar').classList.remove('open');document.getElementById('overlay').classList.remove('show')}
+  window.addEventListener('scroll',()=>{document.getElementById('header').classList.toggle('scrolled',window.scrollY>20)});
+  let cur = 0;
+  const sliderImages = ['girl.jpg', 'most.jpg', 'aitool3.jpg', 'Gat.jpg'];
+  const sliderLinks = ['fol2.html?category=ادوات AI', 'fol2.html?category=قنوات', 'fol2.html?category=العاب', 'fol2.html?category=العاب'];
+  function goToCurrentCategory(){ window.location.href = sliderLinks[cur]; }
+  const sliderImgEl = document.getElementById('mainSliderImg');
+  const suiteDots = document.querySelectorAll('.suite-dot');
+  function goSlide(index) {
+    cur = ((index % sliderImages.length) + sliderImages.length) % sliderImages.length;
+    if (sliderImgEl) sliderImgEl.src = sliderImages[cur];
+    suiteDots.forEach((d, i) => d.classList.toggle('active', i === cur));
+  }
+  setInterval(() => { goSlide(cur + 1); }, 9000);
+  const searchCatalog = [
+    { label: "ألعاب", tag: "قسم الألعاب", url: "fol2.html?category=العاب", keywords: ["العاب", "ألعاب", "لعب", "لعبة", "شحن العاب", "شحن ألعاب", "pubg", "free fire", "crossfire", "شدات", "جواهر"] },
+    { label: "اشتراكات", tag: "باقات وخدمات", url: "#subscriptions", keywords: ["اشتراكات", "اشتراك", "باقات", "تجديد", "حسابات", "ال"] },
+    { label: "أدوات AI", tag: "ذكاء اصطناعي", url: "fol2.html?category=ادوات AI", keywords: ["ادوات ai", "أدوات ai", "ai", "ذكاء اصطناعي", "ذكاء", "ذكي", "chatgpt", "gemini", "claude", "proximity"] },
+    { label: "قنوات", tag: "قنوات واشتراكات", url: "fol2.html?category=قنوات", keywords: ["قنوات", "قناة", "bein", "netflix", "افلام", "مسلسلات", "رياضة"] },
+    { label: "شحن الألعاب", tag: "فودافون كاش", url: "fol2.html?category=العاب", keywords: ["شحن الالعاب", "شحن الألعاب", "العاب", "ألعاب", "شدات", "جواهر", "zp", "uc"] },
+    { label: "PUBG Mobile - شحن شدات", tag: "ألعاب", url: "fol2.html?category=العاب&q=pubg", keywords: ["pubg", "ببجي", "شدات", "uc", "العاب", "ألعاب"] },
+    { label: "Free Fire - شحن جواهر", tag: "ألعاب", url: "fol2.html?category=العاب&q=freefire", keywords: ["free fire", "فري فاير", "جواهر", "العاب", "ألعاب"] },
+    { label: "ChatGPT & Gemini & Claude", tag: "ذكاء اصطناعي", url: "fol2.html?category=ادوات AI", keywords: ["chatgpt", "gemini", "claude", "proximity", "ذكاء اصطناعي", "ذكاء", "ai"] }
+  ];
+  function normalizeArabic(text) {
+    return (text || '').toLowerCase().trim().replace(/[أإآا]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/\s+/g, ' ');
+  }
+  function escapeRegExp(str) { return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function highlightMatch(label, rawQuery) {
+    const cleanQ = (rawQuery || '').trim();
+    if (!cleanQ) return label;
+    const regex = new RegExp(`(${escapeRegExp(cleanQ)})`, 'ig');
+    return label.replace(regex, '<mark>$1</mark>');
+  }
+  const introSearchInput = document.getElementById('introSearchInput');
+  const searchSuggestionsBox = document.getElementById('searchSuggestionsBox');
+  const searchLensCard = document.getElementById('searchLensCard');
+  let activeSuggestionIndex = -1;
+  let currentMatches = [];
+  function getMatchedSuggestions(rawQuery) {
+    const qNorm = normalizeArabic(rawQuery);
+    if (!qNorm) return [];
+    return searchCatalog.map(item => {
+      const normLabel = normalizeArabic(item.label);
+      const normTag = normalizeArabic(item.tag);
+      const normKeys = item.keywords.map(k => normalizeArabic(k));
+      const startsLabel = normLabel.startsWith(qNorm);
+      const startsKeyword = normKeys.some(k => k.startsWith(qNorm));
+      const includesLabel = normLabel.includes(qNorm);
+      const includesKeyword = normKeys.some(k => k.includes(qNorm));
+      const includesTag = normTag.includes(qNorm);
+      let score = 0;
+      if (startsLabel) score += 100;
+      else if (startsKeyword) score += 80;
+      else if (includesLabel) score += 60;
+      else if (includesKeyword) score += 40;
+      else if (includesTag) score += 20;
+      return { ...item, score };
+    }).filter(item => item.score > 0).sort((a, b) => b.score - a.score).slice(0, 6);
+  }
+  function selectSuggestion(item) {
+    if (!item) return;
+    if (introSearchInput) introSearchInput.value = item.label;
+    closeSuggestions();
+    if (item.url.startsWith('#')) {
+      const target = document.querySelector(item.url);
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      window.location.href = item.url;
+    }
+  }
+  function renderSuggestions(rawQuery) {
+    const q = (rawQuery || '').trim();
+    activeSuggestionIndex = -1;
+    if (!q) { currentMatches = []; closeSuggestions(); return; }
+    currentMatches = getMatchedSuggestions(q);
+    searchLensCard.classList.add('open');
+    searchSuggestionsBox.classList.add('show');
+    if (!currentMatches.length) {
+      searchSuggestionsBox.innerHTML = `<div class="suggestion-empty">لا توجد اقتراحات مطابقة لـ "${q}" — اضغط بحث للانتقال للمنتجات</div>`;
+      return;
+    }
+    searchSuggestionsBox.innerHTML = currentMatches.map((item, idx) =>
+      `<button type="button" class="suggestion-item" role="option" data-idx="${idx}" onmousedown="event.preventDefault(); selectSuggestion(currentMatches[${idx}])">
+        <span class="suggestion-main">
+          <svg class="modern-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>${highlightMatch(item.label, q)}</span>
+        </span>
+        <span class="suggestion-tag">${item.tag}</span>
+      </button>`
+    ).join('');
+  }
+  function closeSuggestions() { searchSuggestionsBox.classList.remove('show'); searchLensCard.classList.remove('open'); activeSuggestionIndex = -1; }
+  function handleSearchInput() { renderSuggestions(introSearchInput ? introSearchInput.value : ''); }
+  function updateActiveSuggestion() {
+    const buttons = searchSuggestionsBox.querySelectorAll('.suggestion-item');
+    buttons.forEach((btn, i) => btn.classList.toggle('active', i === activeSuggestionIndex));
+  }
+  function handleSearchKeydown(e) {
+    const buttons = searchSuggestionsBox.querySelectorAll('.suggestion-item');
+    if (e.key === 'ArrowDown' && buttons.length) { e.preventDefault(); activeSuggestionIndex = (activeSuggestionIndex + 1) % buttons.length; updateActiveSuggestion(); }
+    else if (e.key === 'ArrowUp' && buttons.length) { e.preventDefault(); activeSuggestionIndex = (activeSuggestionIndex - 1 + buttons.length) % buttons.length; updateActiveSuggestion(); }
+    else if (e.key === 'Enter') {
+      e.preventDefault();
+      if (activeSuggestionIndex >= 0 && currentMatches[activeSuggestionIndex]) { selectSuggestion(currentMatches[activeSuggestionIndex]); }
+      else { runIntroSearch(); }
+    }
+    else if (e.key === 'Escape') { closeSuggestions(); }
+  }
+  document.addEventListener('click', (e) => { const wrapper = document.getElementById('searchWrapper'); if (wrapper && !wrapper.contains(e.target)) { closeSuggestions(); } });
+  function runIntroSearch() {
+    const q = (introSearchInput ? introSearchInput.value : '').trim().toLowerCase();
+    if (!q) { if (introSearchInput) introSearchInput.focus(); return; }
+    closeSuggestions();
+    if (q.includes('لعب') || q.includes('العاب') || q.includes('ألعاب') || q.includes('pubg') || q.includes('free') || q.includes('cross') || q.includes('شدات') || q.includes('جواهر')) { window.location.href = 'fol2.html?category=العاب'; }
+    else if (q.includes('قن') || q.includes('bein') || q.includes('netflix') || q.includes('افلام') || q.includes('مسلسلات')) { window.location.href = 'fol2.html?category=قنوات'; }
+    else { window.location.href = 'fol2.html?category=ادوات AI&q=' + encodeURIComponent(q); }
+  }
+  const reviews = [
+    {text:'"أفضل موقع اشتراكات اشتريت منه، فعلولي Netflix في 5 دقايق"', name:'أحمد محمد - مصر 🇪🇬'},
+    {text:'"طلبت ChatGPT ووصلني على طول، تعامل راقي وأسعار ممتازة"', name:'سارة العتيبي - السعودية 🇸🇦'},
+    {text:'"جربت beIN Sport من عندهم، تفعيل سريع ودعم ما يقصر أبداً"', name:'خالد الشمري - السعودية 🇸🇦'},
+    {text:'"شحنت شدات ببجي في ثواني، والله ناس ثقة ومحترمين"', name:'محمود حسن - مصر 🇪🇬'},
+    {text:'"اشتركت Claude Pro والسعر عندهم أرخص من أي مكان تاني"', name:'عبدالله القحطاني - السعودية 🇸🇦'},
+    {text:'"كنت خايف أطلب أونلاين، بس طلعوا أسرع مما تخيلت"', name:'مصطفى كريم - مصر 🇪🇬'},
+    {text:'"دعمهم يرد في نفس اللحظة، حتى بعد التفعيل بيتابعوا معاك"', name:'نورة الدوسري - السعودية 🇸🇦'},
+    {text:'"ثالث مرة أطلب منهم، كل مرة نفس السرعة ونفس الاحترام"', name:'عمر السيد - مصر 🇪🇬'},
+    {text:'"فعلولي شاهد و Netflix مع بعض في نفس اليوم، شغل نظيف"', name:'فيصل المطيري - السعودية 🇸🇦'},
+    {text:'"أحسن حاجة إن الدفع فودافون كاش، سهل وسريع وآمن"', name:'يوسف رمضان - مصر 🇪🇬'}
+  ];
+  let r = 0;
+  function showReview(){
+    const t = document.getElementById('reviewText');
+    const n = document.getElementById('reviewName');
+    if(!t || !n) return;
+    t.textContent = reviews[r].text;
+    n.textContent = reviews[r].name;
+    r = (r + 1) % reviews.length;
+  }
+  setInterval(showReview, 8000);
+</script>
+</body>
+</html>
