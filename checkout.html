@@ -470,7 +470,7 @@ function toggleMenu(e){ e.stopPropagation(); $('navDropdown').classList.toggle('
 function closeMenu(){ $('navDropdown').classList.add('hidden'); }
 function openSupport(){ closeMenu(); window.open(SUPPORT_URL, '_blank', 'noopener,noreferrer'); }
 function toggleGuide(){ closeMenu(); $('guideBox').classList.toggle('hidden'); }
-function goBackShop(){ closeMenu(); location.href = 'fol2rrr.html'; }
+function goBackShop(){ closeMenu(); location.href = 'fol2.html'; }
 document.addEventListener('click', e => { if(!$('navDropdown').classList.contains('hidden') && !$('navDropdown').contains(e.target) && !$('menuBtn').contains(e.target)){ closeMenu(); } });
 function copyText(txt, btn){
   const done = ()=>{
