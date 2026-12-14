@@ -2,119 +2,167 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MisterPay - خليك دايماً الأول</title>
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','2442673623179201');fbq('track','PageView');
-</script>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800;900&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:Alexandria,sans-serif}
-html{scroll-behavior:smooth}
-body{background:#0f0a24;color:#f5f3ff;line-height:1.7;overflow-x:clip}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1100px;margin:auto;padding:0 16px}
-header{position:sticky;top:0;z-index:9;background:#0f0a24ee;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff14}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:12px}
-.logo{font-weight:900;font-size:21px;direction:ltr}.logo b,.gold{color:#ffc53d}
-.btn{display:inline-block;background:#ffc53d;color:#1b1038;border-radius:12px;padding:10px 20px;font-weight:800;font-size:13px;text-align:center}
-.ghost{background:#ffffff12;color:#fff}
-.hero{display:grid;gap:28px;padding-block:36px;align-items:center;background:radial-gradient(circle at 20% 70%,#6d3bff66,transparent 60%)}
-@media(min-width:800px){.hero{grid-template-columns:1.2fr 1fr;padding-block:70px}}
-h1{font-size:clamp(30px,7vw,52px);font-weight:900;line-height:1.35}
-.hero p{color:#c4bde6;margin:12px 0 22px;font-size:15px}
-.pay{aspect-ratio:1.6;max-width:360px;width:88%;margin:auto;border-radius:22px;padding:22px;direction:ltr;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#8b5cf6,#4c1d95 60%,#1e1250);box-shadow:0 30px 60px #6d3bff66;transform:rotate(-6deg);border:1px solid #ffffff33}
-.chip{width:44px;height:32px;border-radius:7px;background:linear-gradient(135deg,#ffe08a,#d99a0b)}
-h2{font-size:23px;font-weight:800;margin:40px 0 16px}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(min-width:800px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.cat{height:150px;border-radius:20px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:800;background:linear-gradient(160deg,var(--a),var(--b))}
-.cat small{font-weight:400;font-size:11px;opacity:.85}
-.cat:first-child{grid-column:1/-1}
-@media(min-width:800px){.cat:first-child{grid-column:span 2}}
-.card{background:#1b1440;border:1px solid #ffffff14;border-radius:20px;padding:8px;display:flex;flex-direction:column;gap:8px;text-align:center;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-4px);border-color:#8b5cf6}
-.pic{height:130px;border-radius:14px;background:linear-gradient(135deg,#6d3bff,#2a1a66);overflow:hidden}
-.pic img{width:100%;height:100%;object-fit:cover;display:block}
-.card h3{font-size:13px;flex:1}
-.price{color:#ffc53d;font-weight:900;font-size:17px}
-.info{background:#1b1440;border-radius:18px;padding:16px;font-size:12px;color:#c4bde6}
-.info b{display:block;color:#fff;font-size:14px}
-.pays{display:flex;gap:10px;flex-wrap:wrap}
-.pays span{background:#fff;color:#1b1038;border-radius:12px;padding:10px 16px;font-weight:800;font-size:12px}
-details{background:#1b1440;border-radius:14px;padding:14px;margin-bottom:8px;font-size:13px}
-summary{cursor:pointer;font-weight:600}
-footer{margin-top:48px;padding:44px 16px 80px;text-align:center;background:linear-gradient(#6d3bff,#3b1d99)}
-.wa{position:fixed;left:14px;bottom:14px;z-index:10;background:#25d366;border-radius:99px}
-:focus-visible{outline:3px solid #ffc53d;outline-offset:3px}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MisterPay - ميستر باي</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>body{font-family:'Tajawal',sans-serif;background:#f0fdfa}</style>
 </head>
 <body>
-<header><div class="wrap"><a href="#" class="logo">Mister <b>Pay</b></a><a class="btn w">اطلب الآن</a></div></header>
+<div id="root"></div>
 
-<main class="wrap">
-  <section class="hero">
-    <div>
-      <h1>ادفع كاش،<br><span class="gold">واستلم خدمتك</span></h1>
-      <p>ذكاء اصطناعي وقنوات وشحن ألعاب، بفودافون كاش ومن غير فيزا.</p>
-      <a class="btn" href="#products">شوف المنتجات</a> <a class="btn ghost w">كلمنا واتساب</a>
-    </div>
-    <div class="pay" aria-hidden="true"><div class="chip"></div><div><div class="logo">Mister <b>Pay</b></div><small>خليك دايماً الأول</small></div></div>
-  </section>
+<script type="text/babel">
+const { useState, useEffect } = React;
 
-  <h2>اختار عالمك</h2>
-  <div class="grid">
-    <a class="cat" style="--a:#7c3aed;--b:#2e1065" href="fol2.html?category=ادوات AI">أدوات الذكاء الاصطناعي<small>ChatGPT و Gemini و Claude و Grok</small></a>
-    <a class="cat" style="--a:#e11d48;--b:#4c0519" href="fol2.html?category=قنوات">القنوات<small>Netflix وشاهد و beIN</small></a>
-    <a class="cat" style="--a:#0d9488;--b:#042f2e" href="fol2.html?category=العاب">الألعاب<small>PUBG و Free Fire</small></a>
-  </div>
-
-  <h2 id="products">الأكثر طلباً</h2>
-  <div class="grid" id="list"></div>
-
-  <h2>٣ خطوات بس</h2>
-  <div class="grid">
-    <div class="info"><b>١. اختار</b>الخدمة اللي محتاجها</div>
-    <div class="info"><b>٢. اطلب</b>رسالة جاهزة على واتساب</div>
-    <div class="info"><b>٣. ادفع</b>بالطريقة اللي تناسبك</div>
-    <div class="info"><b>استلم</b>وابدأ استخدم خدمتك</div>
-  </div>
-
-  <h2>طرق الدفع</h2>
-  <div class="pays"><span>فودافون كاش</span><span>فوري</span><span>فيزا</span><span>WE Pay</span></div>
-
-  <h2>أسئلة بتتسأل كتير</h2>
-  <details><summary>أطلب إزاي؟</summary>اختار المنتج واضغط "اطلب".</details>
-  <details><summary>لو حصلت مشكلة بعد التفعيل؟</summary>ابعتلنا تفاصيل الطلب على واتساب وهنتابع معاك.</details>
-</main>
-
-<footer><h2 style="margin:0 0 14px">جاهز تبدأ؟</h2><a class="btn w">اطلب على واتساب</a><p style="margin-top:20px;font-size:11px">MisterPay © 2026</p></footer>
-<a class="btn wa w">واتساب</a>
-
-<script>
-const wa = t => 'https://wa.me/201064702260?text=' + encodeURIComponent(t);
+// === الداتا كلها هنا، لو عايز تزود منتج زود سطر هنا بس ===
 const products = [
-  ['باقات Netflix','499 جنيه','nel.jpg'],
-  ['شدات PUBG Mobile','50 جنيه','Gg.jpg'],
-  ['Claude Pro','899 جنيه','cla.jpg'],
-  ['اشتراك beIN Sport','1199 جنيه','bein.jpg'],
-  ['ChatGPT Plus','749 جنيه','Gat.jpg'],
-  ['Gemini Pro','699 جنيه','Gemy.jpg'],
-  ['شحن Free Fire','299 جنيه','freefire.jpg'],
-  ['شحن CrossFire','من 35 جنيه','crossfire.jpg']
+  { id: 1, title: "Netflix باقات", price: "499 جنية", img: "nel.jpg", cat: "قنوات", badge: "الأكثر طلباً" },
+  { id: 2, title: "شحن شدات PUBG-M", price: "50 جنية", img: "Gg.jpg", cat: "العاب", badge: "الأكثر طلباً" },
+  { id: 3, title: "Claude Pro", price: "899 EGP", img: "cla.jpg", cat: "ادوات AI", badge: "VIP" },
+  { id: 4, title: "اشتراك beIN Sport", price: "1199 جنيه", img: "bein.jpg", cat: "قنوات", badge: "الأكثر طلباً" },
+  { id: 5, title: "ChatGPT Plus", price: "749 جنيه", img: "Gat.jpg", cat: "ادوات AI", badge: "الأكثر طلباً" },
+  { id: 6, title: "Gemini Pro", price: "699 جنيه", img: "Gemy.jpg", cat: "ادوات AI", badge: "الأكثر طلباً" },
+  { id: 7, title: "Free Fire شحن الان", price: "299 جنيه", img: "freefire.jpg", cat: "العاب", badge: "الأكثر طلباً" },
+  { id: 8, title: "CrossFire شحن الان", price: "من 35 جنيه", img: "crossfire.jpg", cat: "العاب", badge: "الأكثر طلباً" },
 ];
-document.getElementById('list').innerHTML = products.map(([n,p,i]) => `
-  <article class="card">
-    <div class="pic"><img src="${i}" alt="${n}" loading="lazy" onerror="this.remove()"></div>
-    <h3>${n}</h3><div class="price">${p}</div>
-    <a class="btn" target="_blank" rel="noopener" href="${wa(`عايز أطلب: ${n} (${p})`)}">اطلب</a>
-  </article>`).join('');
-document.querySelectorAll('.w').forEach(a => {
-  a.href = wa('عايز أطلب من MisterPay');
-  a.target = '_blank';
-  a.rel = 'noopener';
-});
+
+const reviews = [
+  { text: '"أفضل موقع اشتراكات اشتريت منه، فعلولي Netflix في 5 دقايق"', name: "أحمد محمد - مصر 🇪🇬" },
+  { text: '"طلبت ChatGPT ووصلني على طول، تعامل راقي وأسعار ممتازة"', name: "سارة العتيبي - السعودية 🇸🇦" },
+  { text: '"شحنت شدات ببجي في ثواني، والله ناس ثقة ومحترمين"', name: "محمود حسن - مصر 🇪🇬" },
+];
+
+const sliderImages = [
+  { img: "girl.jpg", cat: "ادوات AI" },
+  { img: "aitool3.jpg", cat: "قنوات" },
+  { img: "Gat.jpg", cat: "العاب" },
+];
+
+function App() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [cur, setCur] = useState(0);
+  const [reviewIdx, setReviewIdx] = useState(0);
+  const [query, setQuery] = useState("");
+
+  useEffect(() => {
+    const t = setInterval(() => setReviewIdx(r => (r + 1) % reviews.length), 8000);
+    return () => clearInterval(t);
+  }, []);
+
+  const goSlide = (i) => setCur(((i % sliderImages.length) + sliderImages.length) % sliderImages.length);
+  const goToCat = (cat) => window.location.href = `fol2.html?category=${cat}`;
+
+  return (
+    <div className="min-h-screen text-slate-900 overflow-x-clip">
+      {/* Header */}
+      <header className="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div className="max-w-[1120px] mx-auto px-3.5 flex justify-between items-center py-2.5">
+          <a href="#" className="flex items-center gap-2 font-black text-[19px]">Mister <span className="text-amber-500">Pay</span></a>
+          <nav className="hidden md:flex gap-6 font-bold text-[14.5px] text-slate-700">
+            <a href="#subscriptions" className="hover:text-violet-600">الاشتراكات</a>
+            <a href="#all-products" className="hover:text-violet-600">المنتجات</a>
+            <a href="#how" className="hover:text-violet-600">إزاي تشتغل</a>
+            <a href="#features" className="hover:text-violet-600">المميزات</a>
+          </nav>
+          <div className="flex gap-2 items-center">
+            <a href="https://wa.me/201064702260" target="_blank" className="hidden md:inline-flex bg-[#071b3a] text-white px-4 py-2 rounded-full font-extrabold text-[13.5px]">اطلب الآن</a>
+            <button onClick={() => setMenuOpen(true)} className="md:hidden w-[38px] h-[38px] grid place-items-center border rounded-xl bg-white">☰</button>
+          </div>
+        </div>
+      </header>
+
+      {menuOpen && (
+        <div>
+          <div className="fixed inset-0 bg-slate-900/45 z-[60]" onClick={() => setMenuOpen(false)} />
+          <aside className="fixed top-0 right-0 w-[280px] h-full bg-white z-[61] p-5">
+            <div className="flex justify-between items-center mb-4"><b>القائمة</b><button onClick={() => setMenuOpen(false)} className="w-8 h-8 rounded-full border">✕</button></div>
+            <a href="#subscriptions" onClick={() => setMenuOpen(false)} className="block py-3 border-b">الاشتراكات</a>
+            <a href="#all-products" onClick={() => setMenuOpen(false)} className="block py-3 border-b">المنتجات</a>
+            <a href="#how" onClick={() => setMenuOpen(false)} className="block py-3 border-b">إزاي تشتغل</a>
+          </aside>
+        </div>
+      )}
+
+      {/* Search + Slider */}
+      <section className="pt-[76px]">
+        <div className="max-w-[1120px] mx-auto px-3.5 flex flex-col gap-3">
+          <div className="flex items-center gap-2 bg-white border rounded-xl px-3 py-2 shadow-sm">
+            <span>🔍</span>
+            <input value={query} onChange={e => setQuery(e.target.value)} placeholder="ابحث عن Ai ..." className="flex-1 outline-none font-bold text-[13.5px]" />
+            <button onClick={() => goToCat("ادوات AI")} className="bg-[#071b3a] text-white px-4 py-1.5 rounded-lg font-extrabold text-[13px]">بحث</button>
+          </div>
+          <div className="relative w-full h-[210px] md:h-[380px] rounded-2xl overflow-hidden border bg-white">
+            <img src={sliderImages[cur].img} className="w-full h-full object-cover" />
+            <button onClick={() => goSlide(cur - 1)} className="absolute top-1/2 -translate-y-1/2 right-2 w-9 h-9 bg-white rounded-full shadow grid place-items-center font-black">‹</button>
+            <button onClick={() => goSlide(cur + 1)} className="absolute top-1/2 -translate-y-1/2 left-2 w-9 h-9 bg-white rounded-full shadow grid place-items-center font-black">›</button>
+            <button onClick={() => goToCat(sliderImages[cur].cat)} className="absolute bottom-3 right-3 bg-[#071b3a] text-white px-4 py-2 rounded-full text-xs font-black">‹ تفاصيل أكثر</button>
+          </div>
+          <div className="flex justify-center gap-1.5">
+            {sliderImages.map((_, i) => (
+              <button key={i} onClick={() => goSlide(i)} className={`h-2 rounded-full ${i === cur ? "w-5 bg-violet-600" : "w-2 bg-slate-300"}`} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Products */}
+      <section id="all-products" className="max-w-[1120px] mx-auto px-3.5 py-4">
+        <div className="bg-white/90 border rounded-2xl p-4 shadow-sm">
+          <h2 className="text-center text-[22px] font-black">ادفع كاش وستلم خدمتك مع <span className="text-violet-600">MisterPay</span></h2>
+          <p className="text-center text-slate-500 text-[13px] font-bold mt-1">احصل الان على بطاقة Misterpay وطلب الخدمات مجانا ...</p>
+        </div>
+        <div className="text-center my-4">
+          <h2 className="text-[22px] font-black">المنتجات <span className="text-violet-600">الأكثر طلباً</span></h2>
+          <p className="text-[13px] text-slate-500 font-bold">اختيارات العملاء بأفضل الأسعار</p>
+        </div>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+          {products.map(p => (
+            <div key={p.id} onClick={() => goToCat(p.cat)} className="bg-white border rounded-2xl overflow-hidden shadow-sm cursor-pointer flex flex-col">
+              <div className="relative h-[110px] md:h-[125px] bg-slate-50">
+                <img src={p.img} className="w-full h-full object-cover" loading="lazy" />
+                <span className="absolute top-2 right-2 bg-violet-600 text-white text-[9.5px] font-extrabold px-2 py-1 rounded-full">{p.badge}</span>
+              </div>
+              <div className="p-2.5 text-center flex flex-col flex-1 justify-between">
+                <h3 className="text-[13.5px] font-black min-h-[36px] flex items-center justify-center">{p.title}</h3>
+                <div className="text-[13.5px] font-black text-violet-700 border-t border-slate-100 pt-1.5 my-1.5">{p.price}</div>
+                <button onClick={e => { e.stopPropagation(); goToCat(p.cat); }} className="w-full bg-[#071b3a] text-white rounded-full py-2 text-xs font-black">اطلب الآن</button>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-3 my-4">
+          <div className="bg-[#071b3a] rounded-2xl p-5 text-white text-center flex items-center justify-center min-h-[140px]">
+            <div>
+              <h3 className="text-[17px] font-black">آراء عملائنا</h3>
+              <div className="text-amber-300 tracking-widest">★★★★★</div>
+              <p className="font-extrabold text-[13.5px] min-h-[44px]">{reviews[reviewIdx].text}</p>
+              <b className="block mt-1 text-xs text-violet-300">{reviews[reviewIdx].name}</b>
+            </div>
+          </div>
+          <div className="bg-white border rounded-2xl p-4 text-center">
+            <h3 className="font-black text-[17px] mb-3">طرق الدفع المتاحة</h3>
+            <div className="grid grid-cols-4 gap-2 text-[11px] font-extrabold text-slate-700">
+              <div>فودافون كاش</div><div>فوري</div><div>فيزا</div><div>WE PAY</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer className="bg-[#071b3a] text-white text-center px-4 py-10 mt-3">
+        <h2 className="text-[25px] font-black">جاهز تبدأ؟ اطلب دلوقتي</h2>
+        <p className="text-violet-200 text-[13.5px] mb-4">متخليش عميل يستناك. تواصل معانا على واتساب وهننجز طلبك فوراً</p>
+        <a href="https://wa.me/201064702260" target="_blank" className="inline-flex bg-white text-[#071b3a] px-6 py-3 rounded-full font-extrabold text-[14.5px]">اطلب الآن على واتساب</a>
+        <p className="text-violet-200 text-xs mt-7 pt-4 border-t border-white/15">MisterPay © 2026 - متخليش عميل يستناك</p>
+      </footer>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
 </script>
 </body>
 </html>
